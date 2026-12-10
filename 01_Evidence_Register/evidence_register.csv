@@ -1,0 +1,17 @@
+﻿id,sumber,jenis_sumber,tanggal,validitas,fakta_yang_didukung,konflik_informasi,celah_bukti,tautan
+E-01,Keterbukaan informasi BEI (surat Direktur BFI Finance kepada OJK dan BEI),Dokumen resmi,2023-05-24,A,Insiden terjadi 21 Mei 2023; sistem dimatikan sementara; layanan terganggu; belum ada indikasi kebocoran; pemulihan bertahap,Tidak menyebut jenis malware atau vektor,Tidak ada rincian aset dan durasi per layanan,
+E-02,Bisnis.com,Media nasional,2023-05-24,B,Mengutip surat perusahaan; konfirmasi serangan,-,Bergantung pada surat yang sama,https://finansial.bisnis.com/read/20230524/89/1658985/
+E-03,Kompas.id,Media nasional,2023-05-24,B,Konfirmasi dan kutipan langsung Direktur; keluhan konsumen sejak 21 Mei,-,Tidak ada data kuantitatif,https://www.kompas.id/artikel/bfi-finance-akui-alami-serangan-siber
+E-04,Tempo.co,Media nasional,2023-05-25,B,Pernyataan data nasabah aman,Bertentangan dengan sifat insiden yang diduga ransomware,Tidak ada metode verifikasi yang dijelaskan,
+E-05,The Jakarta Post,Media nasional,2023-05-25,B,Konfirmasi insiden dan pemulihan bertahap,-,Ringkasan tanpa detail teknis,https://www.thejakartapost.com/business/2023/05/25/bfi-finance-latest-financial-firm-to-report-cyberattack
+E-06,Tirto.id,Media nasional,2023-05-25,B,Konfirmasi waktu dan mekanisme pemutusan sistem,-,Tidak ada data dampak,https://tirto.id/fakta-serangan-siber-bfi-finance-benarkah-kena-gangguan-gKgZ
+E-07,iNews,Media nasional,2023-05-24,B,Kutipan pernyataan perusahaan,-,Duplikasi E-02,https://www.inews.id/finance/bisnis/setelah-bsi-giliran-bfi-finance-alami-serangan-siber
+E-08,Bisnis.com (pemulihan operasional),Media nasional,2023-05-24,B,Penggunaan konsultan keamanan siber; reviu menyeluruh; pembayaran virtual pulih,-,Nama konsultan tidak disebut,https://finansial.bisnis.com/read/20230525/89/1659095/
+E-09,Tempo.co (kronologi),Media nasional,2023-05-26,B,Pesan pemeliharaan 22 Mei; kronologi pemulihan,Narasi pemeliharaan berbeda dari serangan,Tidak ada konfirmasi resmi atas alasan pesan,https://www.tempo.co/ekonomi/kronologi-bfi-finance-kena-serangan-siber-hingga-pemulihan-layanan-nasabah-183895
+E-10,Infobanknews,Media nasional,2023-05-24,B,Sistem utama dimatikan; layanan dan operasional terganggu,-,Tidak ada detail,
+E-11,Kontan.co.id,Media nasional,2025-11-28,C,Kode berbahaya disisipkan ke aplikasi; pemasangan ulang memakan waktu lama,Tidak dapat diverifikasi ulang,Tautan arsip belum lengkap,
+E-12,Bisnis.com (penagihan manual),Media nasional,2023-11-15,C,Sistem penagihan belum sepenuhnya pulih,Tidak dapat diverifikasi ulang,Tautan arsip belum lengkap,
+E-13,Laporan belanja modal TI 2025,Laporan keuangan dan pemberitaan,2025-01-01,C,Anggaran TI Rp200-300 miliar pasca-insiden,Tidak jelas apakah seluruhnya untuk keamanan,Tautan arsip belum lengkap,
+E-14,CNN Indonesia (klaim LockBit atas BSI),Media nasional,2023-05-13,C,Klaim grup peretas dan tangkapan layar; permintaan 20 juta dolar,"Klaim pihak pelaku, tidak diverifikasi","Pembanding, bukan bukti BFI",
+E-15,Tempo.co (data BSI),Media nasional,2023-05-17,C,Klaim 8.133 file dan data 24.437 karyawan,Klaim pihak ketiga,"Pembanding, bukan bukti BFI",
+E-16,"Teks Perpres 82/2022, PP 71/2019, UU 27/2022, POJK 4/2021",Peraturan,2021-2022,A,Kewajiban hukum yang berlaku saat insiden,-,Tidak membuktikan pemenuhan kewajiban,https://peraturan.bpk.go.id/

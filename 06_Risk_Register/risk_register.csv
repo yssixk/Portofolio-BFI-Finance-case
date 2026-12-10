@@ -1,0 +1,13 @@
+﻿id,kategori,risiko,penyebab,likelihood,impact,score,prioritas,pemilik,kontrol_tambahan
+R-01,Teknis,Pergerakan lateral tanpa hambatan karena segmentasi jaringan lemah,Konektivitas datar antar sistem,4,5,20,Tinggi,Kepala TI / CISO,Mikrosegmentasi zona inti
+R-02,Teknis,Penyalahgunaan kredensial karena autentikasi tidak tahan phishing,Belum ada MFA menyeluruh,4,5,20,Tinggi,Kepala Keamanan Informasi,MFA dan akses berbasis identitas
+R-03,Teknis,Pemulihan lama karena backup tidak immutable,Backup dapat dienkripsi penyerang,3,5,15,Tinggi,Kepala Operasi TI,Backup immutable dan uji restore
+R-04,Data,Eksfiltrasi data nasabah tidak terdeteksi,Telemetri dan kontrol eksfiltrasi terbatas,3,5,15,Tinggi,Data Protection Officer,Pemantauan akses data dan DLP
+R-05,Kepatuhan,Keterlambatan pelaporan ke CSIRT sektoral,Jalur dan tenggat belum terintegrasi,4,3,12,Sedang,Kepatuhan / Sekretaris Perusahaan,SOP pelaporan 1x24 jam
+R-06,Teknis,Kode berbahaya pada aplikasi produksi,Kontrol integritas dan rantai pasok lemah,3,4,12,Sedang,Kepala Pengembangan Aplikasi,Penandatanganan kode dan pemindaian
+R-07,Operasional,Ketergantungan pada penanganan manual saat sistem mati,Prosedur kontingensi belum terbukti,3,4,12,Sedang,Kepala Operasional,Rencana kontingensi dan simulasi
+R-08,Hukum,Gugatan atau sanksi akibat keterbukaan informasi dinilai kurang,Ambang materialitas tidak jelas,2,4,8,Sedang,Sekretaris Perusahaan,Kajian ambang materialitas
+R-09,Reputasi,Kehilangan kepercayaan mitra pembiayaan,Insiden berulang,3,4,12,Sedang,Direksi,Komunikasi krisis dan transparansi
+R-10,Pihak ketiga,Kegagalan kontrol vendor atau konsultan,Batas tanggung jawab kontraktual tidak jelas,3,3,9,Sedang,Pengadaan / Legal,Klausul keamanan dan hak audit
+R-11,SDM,Kelelahan tim dan hilangnya pengetahuan pasca-insiden,Beban pemulihan tinggi,4,2,8,Sedang,HR dan Kepala TI,Rotasi dan dokumentasi
+R-12,Kepatuhan,Status IIV tidak jelas sehingga kewajiban spesifik terlewat,Belum ada penetapan formal,3,3,9,Sedang,Kepatuhan,Klarifikasi status ke OJK

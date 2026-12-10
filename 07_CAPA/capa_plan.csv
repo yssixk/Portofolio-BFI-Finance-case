@@ -1,0 +1,13 @@
+﻿no,tindakan,jenis,pic,prioritas,jadwal,bukti_verifikasi
+1,"Inventarisasi aset kritis, akun layanan, dan dependensi antar sistem",Preventif,Kepala TI,Tinggi,0-3 bulan,Register aset lengkap dan tervalidasi
+2,Aktifkan MFA pada seluruh akun istimewa dan akses jarak jauh,Preventif,Kepala Keamanan Informasi,Tinggi,0-3 bulan,Laporan cakupan MFA 100%
+3,Terapkan backup immutable dan uji pemulihan triwulanan,Korektif,Kepala Operasi TI,Tinggi,0-4 bulan,Berita acara uji restore
+4,Susun SOP pelaporan insiden 1x24 jam ke CSIRT sektoral dan bursa,Korektif,Kepatuhan / Sekretaris Perusahaan,Tinggi,0-2 bulan,SOP disahkan direksi; simulasi pelaporan
+5,Bentuk dan latih tim tanggap insiden organisasi,Preventif,Direksi,Tinggi,0-6 bulan,SK tim dan catatan latihan
+6,Segmentasi zona sistem inti dan pisahkan lingkungan produksi,Preventif,Kepala Infrastruktur,Tinggi,3-9 bulan,Diagram jaringan baru dan hasil uji isolasi
+7,Ganti akses VPN dengan ZTNA untuk akses jarak jauh,Preventif,Kepala Infrastruktur,Sedang,6-12 bulan,Laporan migrasi akses
+8,Pasang SIEM terpusat untuk log autentikasi dan akses data,Preventif,Kepala Keamanan Informasi,Sedang,6-15 bulan,Dasbor dan aturan deteksi aktif
+9,Terapkan pemantauan integritas dan penandatanganan kode,Preventif,Kepala Pengembangan,Sedang,6-12 bulan,Kebijakan penandatanganan dan hasil pemindaian
+10,Klarifikasi status penyelenggara IIV kepada OJK,Kepatuhan,Kepatuhan,Tinggi,0-3 bulan,Surat klarifikasi dan tanggapan
+11,Perbarui klausul keamanan dan hak audit pada kontrak vendor,Preventif,Legal / Pengadaan,Sedang,3-6 bulan,Kontrak diperbarui
+12,Simulasi insiden dan keberlangsungan usaha setiap tahun,Preventif,Direksi,Sedang,12 bulan,Laporan simulasi dan daftar perbaikan

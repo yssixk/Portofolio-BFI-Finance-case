@@ -1,0 +1,16 @@
+﻿pertemuan,pokok_materi,relevansi,alasan
+01,Pengantar hukum siber dan kebijakan publik,Relevan,Kerangka memahami insiden sebagai persoalan hukum dan kebijakan
+02,Lanskap ancaman dan aktor,Relevan,Memisahkan pola umum ransomware dari bukti kasus
+03,Kerangka regulasi TIK Indonesia,Relevan,"Hierarki UU, PP, POJK, dan Perpres"
+04,UU ITE: perbuatan yang dilarang,Relevan,Pasal 30 dan 32 untuk analisis perbuatan pelaku
+05,Tanda tangan dan kontrak elektronik,Kurang relevan,Tidak ada sengketa keabsahan dokumen elektronik
+06,Konsep perlindungan data pribadi,Relevan,Kewajiban jika terjadi kebocoran data nasabah
+07,UU PDP 27/2022,Relevan,Kewajiban pengendali data dan pemberitahuan kebocoran
+08,Yurisdiksi siber dan hukum internasional,Relevan,"Menentukan keberlakuan GDPR, NIS2, Budapest Convention"
+09,Pembuktian dan alat bukti elektronik,Relevan,Menjelaskan mengapa klaim tanpa log tidak dapat diuji
+10,Forensik digital dan rantai kustodi,Relevan,Dasar pernyataan batas: tidak ada log publik
+11,Keamanan siber nasional dan IIV,Sangat relevan,Perpres 82/2022 adalah inti analisis kepatuhan
+12,Standar dan kerangka kerja,Sangat relevan,"NIST SP 800-207, CISA ZTMM, ISO/IEC 27001"
+13,GRC sektor keuangan,Sangat relevan,POJK 4/POJK.05/2021 dan tata kelola risiko TI
+14,Tanggung jawab hukum dan kontrak TI,Relevan,"Peran konsultan, vendor, tanggung jawab direksi"
+15,"Etika, kebijakan, dan laporan profesional",Relevan,Dasar label bukti dan publikasi aman

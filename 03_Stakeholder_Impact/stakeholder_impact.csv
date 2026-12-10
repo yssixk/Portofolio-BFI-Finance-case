@@ -1,0 +1,18 @@
+﻿pihak,tipe,peran,kepentingan,dampak_aktual,dampak_potensial,pengaruh
+Direksi BFI,Internal,Pengambil keputusan,Kelangsungan usaha dan kepatuhan,Beban krisis dan komunikasi publik (F),Tanggung jawab tata kelola (D),Tinggi
+Dewan Komisaris,Internal,Pengawasan,Efektivitas manajemen risiko,Reviu pasca-insiden (D),Tekanan pemegang saham (D),Tinggi
+Divisi TI,Internal,Pengelola sistem,Pemulihan dan stabilitas,Beban pemulihan (F),Kelelahan tim dan kehilangan pengetahuan (I),Tinggi
+Operasional dan penagihan,Internal,Pengguna sistem,Kelancaran proses,Penagihan manual (D),Penurunan produktivitas (I),Sedang
+Kepatuhan dan Sekretaris Perusahaan,Internal,Pemenuhan kewajiban,Kepatuhan pada OJK dan bursa,Penyusunan keterbukaan informasi (F),Sanksi jika pelaporan kurang (D),Tinggi
+Karyawan,Internal,Pelaksana,Stabilitas kerja,Gangguan alat kerja (I),Kebocoran kredensial akibat tekanan (I),Rendah
+Konsumen dan nasabah,Eksternal,Pengguna layanan,Akses layanan dan keamanan data,Layanan terganggu; pembayaran tertunda (F),Penipuan atas nama BFI jika data bocor (D),Sedang
+OJK,Regulator,Pengawas sektor,Stabilitas dan perlindungan konsumen,Menerima laporan (F),Pemeriksaan lanjutan (D),Tinggi
+Bursa Efek Indonesia,Regulator pasar,Otoritas pasar modal,Keterbukaan informasi,Menerima laporan (F),Permintaan penjelasan tambahan (D),Sedang
+BSSN,Pemerintah,Koordinator IIV dan CSIRT nasional,Ketahanan siber nasional,Mungkin menerima laporan (K),Koordinasi penanganan (D),Sedang
+Polri,Penegak hukum,Penyidikan tindak pidana siber,Penegakan hukum,Belum ada informasi penyidikan (K),Penyidikan dan permintaan bukti digital (D),Sedang
+Konsultan keamanan,Pihak ketiga,Pendukung penanganan,Penyelesaian mandat,Terlibat dalam penanganan (F),Tanggung jawab kontraktual (D),Sedang
+Vendor TI dan penyedia layanan,Pihak ketiga,Pemasok,Keberlanjutan kontrak,Mungkin terdampak integrasi (K),Tinjauan kontrak dan jaminan (I),Sedang
+Bank mitra dan dealer,Mitra bisnis,Mitra transaksi,Kelancaran transaksi,Transaksi tertunda (D),Pengalihan kerja sama (D),Sedang
+Pemegang saham dan investor,Eksternal,Pemilik modal,Nilai investasi,Tekanan harga saham (D),Penurunan kepercayaan (D),Tinggi
+Media dan publik,Eksternal,Pengawas tidak langsung,Informasi akurat,Pemberitaan luas (F),Spekulasi dan disinformasi (I),Sedang
+Pelaku,Aktor ancaman,Sumber serangan,Keuntungan ekonomi atau sabotase,Tidak teridentifikasi (K),Pengulangan serangan (D),Rendah

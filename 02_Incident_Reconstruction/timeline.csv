@@ -1,0 +1,15 @@
+﻿no,tanggal,peristiwa,bukti,kepastian,catatan
+1,2023-05-08,BSI dilaporkan diserang ransomware LockBit; layanan terganggu sekitar empat hari,"E-14, E-15",F (pembanding),"Konteks sektor, bukan bukti BFI"
+2,2023-05-10,Klaim LockBit atas BSI beredar melalui kanal grup peretas,E-14,D (pembanding),Klaim pihak pelaku
+3,2023-05-17,Data BSI diklaim dipublikasikan; 8.133 file dan data 24.437 karyawan disebut terdampak,E-15,D (pembanding),"Angka berasal dari klaim, bukan verifikasi"
+4,2023-05-21,BFI Finance mengalami serangan siber; sejumlah sistem utama dimatikan sementara,"E-01, E-02, E-03",F,Tanggal insiden menurut perusahaan
+5,2023-05-22,Pesan pemeliharaan sistem dan jaringan disampaikan melalui kanal resmi,E-09,F,Narasi berbeda dari pengakuan serangan
+6,2023-05-23,Pemberitaan pertama tentang gangguan layanan dan keluhan konsumen,"E-03, E-06",F,Keluhan muncul sejak 21 Mei
+7,2023-05-24,Surat kepada OJK dan BEI: layanan dan sebagian operasional terganggu; belum ada indikasi kebocoran; pemulihan bertahap,E-01,F,Dokumen utama
+8,2023-05-24,Perusahaan menyatakan menggunakan konsultan keamanan siber dan akan reviu menyeluruh,E-08,F,Nama konsultan tidak disebut
+9,2023-05-24,Pembayaran virtual melalui bank mulai dapat diakses kembali,E-08,F,Pemulihan bertahap dimulai
+10,2023-05-25,Pernyataan publik menegaskan data nasabah aman,"E-04, E-05",F,Belum diuji independen
+11,2023-06-01,Pemulihan layanan berjalan bertahap; tidak ada tenggat resmi yang dipublikasikan,"E-04, E-09",F,Tidak ada data durasi per layanan
+12,2023-11-15,Sistem penagihan belum sepenuhnya pulih; penagihan dilakukan manual,E-12,D,Sumber perlu verifikasi tautan
+13,2025-11-28,Manajemen menyatakan kode berbahaya disisipkan ke aplikasi; pemasangan ulang lama; anggaran TI Rp200-300 miliar,"E-11, E-13",D,Tautan arsip belum lengkap
+14,2026-12-10,Tidak ada laporan forensik independen yang dipublikasikan,-,K,Membatasi seluruh analisis teknis

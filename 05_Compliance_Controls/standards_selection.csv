@@ -1,0 +1,9 @@
+﻿standar,versi,domain_atau_kontrol,alasan_pemilihan,status
+NIST SP 800-207,2020,Arsitektur Zero Trust: tujuh prinsip dan komponen logis,Kerangka paling jelas untuk memetakan kontrol per sesi,Benchmark sukarela
+CISA Zero Trust Maturity Model,2.0 (2023),Lima pilar dan tiga kemampuan lintas pilar,Skala kematangan yang dapat dinilai dari luar,Benchmark sukarela
+ISO/IEC 27001,2022,Sistem manajemen keamanan informasi dan Lampiran A,Acuan tata kelola dan audit yang dikenal luas,Sukarela; dapat menjadi syarat kontrak
+ISO/IEC 27035-1,2023,Manajemen insiden keamanan informasi,Acuan tahapan penanganan insiden,Benchmark sukarela
+ISO 22301,2019,Manajemen keberlangsungan usaha,Acuan rencana keberlangsungan dan uji pemulihan,Benchmark sukarela
+Perpres 82/2022 dan Peraturan BSSN 8/2023,"2022, 2023",Pelindungan IIV dan kerangka kerja,Wajib bagi penyelenggara IIV,"Wajib, bersyarat status"
+PP 71/2019,2019,Penyelenggaraan sistem elektronik,Wajib bagi penyelenggara sistem elektronik,Wajib
+POJK 4/POJK.05/2021,2021,Manajemen risiko TI lembaga jasa keuangan nonbank,Wajib bagi BFI sebagai LJKNB,Wajib

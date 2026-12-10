@@ -1,0 +1,17 @@
+# Berkas sistem
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Berkas Office sementara
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Berkas Python
+__pycache__/
+*.pyc
+.venv/
+
+# Hasil pemeriksaan integritas sementara
+SHA256SUMS.txt.bak

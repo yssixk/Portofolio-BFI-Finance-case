@@ -1,0 +1,8 @@
+﻿kategori_aset,contoh_aset,status_dampak,dasar_penilaian
+Sistem inti produksi,"Sistem pencatatan kontrak, sistem piutang",Dimatikan sementara (F),Keterbukaan informasi E-01
+Kanal layanan konsumen,"Portal, aplikasi, contact center",Terganggu (F),Keterbukaan informasi E-01
+Kanal pembayaran,"Virtual account, integrasi bank",Terganggu lalu pulih bertahap (F),Pemberitaan E-08
+Aplikasi berjalan,Aplikasi dengan kode berbahaya tersisip,Perlu pemasangan ulang (D),Pernyataan manajemen E-11
+Data nasabah,Data identitas dan data kontrak,Tidak ada indikasi kebocoran (klaim); belum terverifikasi (K),Keterbukaan informasi E-01
+Infrastruktur jaringan,Jaringan internal antar sistem,Diduga menjadi jalur penyebaran (I),Pola umum ransomware
+Reputasi dan kepercayaan pasar,"Harga saham, kepercayaan mitra",Terganggu sementara (D),Pemberitaan

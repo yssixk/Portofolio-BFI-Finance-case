@@ -1,0 +1,20 @@
+﻿no,regulasi,pasal,unsur_atau_kewajiban,pihak,bukti_penilaian,status,tautan
+1,UU 11/2008 jo. 19/2016 jo. 1/2024 (ITE),Pasal 30,Akses ilegal terhadap sistem elektronik,Pelaku,Tidak ada identifikasi pelaku (K),"Dugaan, belum dapat dibuktikan",https://peraturan.bpk.go.id/
+2,UU ITE,Pasal 32,"Pemindahan, perubahan, atau perusakan informasi elektronik tanpa hak",Pelaku,Tidak ada identifikasi pelaku (K),"Dugaan, belum dapat dibuktikan",
+3,UU ITE,Pasal 46 dan 48,Ketentuan pidana atas Pasal 30 dan 32,Pelaku,Bergantung pada penyidikan,Belum dapat disimpulkan,
+4,PP 71/2019,Pasal 11,"Jaminan layanan, perjanjian keamanan informasi, keamanan komunikasi internal",Penyelenggara sistem elektronik,Tidak ada dokumen publik (K),Tidak dapat diverifikasi,https://peraturan.go.id/id/pp-no-71-tahun-2019
+5,PP 71/2019,Pasal 12,Penerapan manajemen risiko atas kerusakan atau kerugian,Penyelenggara sistem elektronik,Reviu menyeluruh pasca-insiden (F),Terpenuhi secara indikatif,
+6,PP 71/2019,Pasal 13,"Kebijakan tata kelola, prosedur operasi, audit berkala",Penyelenggara sistem elektronik,Tidak ada dokumen publik (K),Tidak dapat diverifikasi,
+7,PP 71/2019,Pasal 22,Rekam jejak audit atas seluruh kegiatan sistem,Penyelenggara sistem elektronik,Tidak ada log publik (K),Tidak dapat diverifikasi,
+8,PP 71/2019,Pasal 23,Pengamanan komponen sistem elektronik,Penyelenggara sistem elektronik,Kode berbahaya sempat tersisip (D),Indikasi kesenjangan,
+9,UU 27/2022 (PDP),Pasal 35,Kewajiban menjaga kerahasiaan dan keamanan data pribadi,Pengendali data,Perusahaan menyatakan data aman (klaim),Tidak dapat diverifikasi,https://peraturan.bpk.go.id/
+10,UU 27/2022 (PDP),Pasal 46,Pemberitahuan kebocoran tertulis maksimal 3x24 jam,Pengendali data,Tidak ada pernyataan kebocoran (K),Belum terpicu,
+11,POJK 4/POJK.05/2021,Pasal 2,Lembaga pembiayaan termasuk ruang lingkup LJKNB,BFI sebagai LJKNB,Status perusahaan sebagai lembaga pembiayaan (F),Berlaku,https://peraturan.go.id/id/peraturan-ojk-no-4-pojk-05-2021-tahun-2021
+12,POJK 4/POJK.05/2021,Ketentuan manajemen risiko TI,"Kerangka manajemen risiko, pengawasan direksi, audit TI, kontinuitas",BFI dan direksi,Tidak ada dokumen publik (K),Tidak dapat diverifikasi,
+13,Perpres 82/2022,Pasal 4 ayat (1) huruf d,Sektor keuangan termasuk sektor IIV,OJK sebagai penanggung jawab sektor,Teks peraturan (F),Berlaku,https://peraturan.go.id/id/perpres-no-82-tahun-2022
+14,Perpres 82/2022,Pasal 12 ayat (3),Penyelenggara IIV membentuk tim tanggap insiden organisasi,Penyelenggara IIV,Status BFI sebagai penyelenggara IIV tidak diketahui (K),Bergantung status,
+15,Perpres 82/2022,Pasal 13 ayat (1),"Laporan insiden ke CSIRT sektoral, tembusan nasional, maksimal 1x24 jam",Penyelenggara IIV,Pelaporan ke bursa dan OJK pada hari ke-3; jalur CSIRT tidak publik,Indikasi kesenjangan,
+16,Perpres 82/2022,Pasal 14,"Penanganan insiden: penanggulangan, pemulihan, informasi, diseminasi",Penyelenggara IIV,Pemulihan bertahap dan komunikasi publik (F),Terpenuhi secara indikatif,
+17,Perpres 82/2022,Pasal 15,"Rencana tanggap insiden, rencana keberlangsungan, dan simulasi",Penyelenggara IIV,Tidak ada dokumen publik (K),Tidak dapat diverifikasi,
+18,UU 21/2011 (OJK),Kewenangan pengaturan dan pengawasan,OJK berwenang mengatur dan mengawasi LJKNB,OJK,Pengawasan sektor (F),Berlaku,
+19,POJK 31/POJK.04/2015,Keterbukaan informasi material,Emiten wajib mengumumkan fakta material,BFI sebagai emiten,Keterbukaan informasi 24 Mei 2023 (F),Terpenuhi secara indikatif,

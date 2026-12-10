@@ -1,0 +1,11 @@
+﻿aktivitas,direksi,kepala_ti,kepatuhan,sekretaris_perusahaan,konsultan,ojk,bssn
+Deteksi dan eskalasi insiden,I,A/R,I,I,C,-,-
+Penghentian dan isolasi sistem,A,R,I,I,C,-,-
+Investigasi forensik,A,C,I,I,R,I,C
+Komunikasi publik dan konsumen,A,C,C,R,C,I,-
+Keterbukaan informasi ke bursa,A,I,C,R,-,I,-
+Pelaporan insiden ke CSIRT sektoral,A,C,R,C,-,I,I
+Pemulihan layanan,A,R,I,I,C,-,-
+Pemberitahuan kebocoran data (jika ada),A,C,R,C,C,I,I
+Reviu pasca-insiden dan perbaikan,A,R,C,I,C,I,-
+Pengawasan dan pemeriksaan,I,C,C,C,-,A/R,C

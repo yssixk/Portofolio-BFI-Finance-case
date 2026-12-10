@@ -1,0 +1,11 @@
+﻿kriteria,acuan,kondisi_teramati,bukti,temuan,kesenjangan,keterbatasan
+Verifikasi identitas sebelum akses,NIST SP 800-207 prinsip 6,Tidak ada informasi publik tentang MFA,-,Tidak dapat dinilai,Kemungkinan akses berbasis jaringan,Tidak ada dokumen internal
+"Akses per sesi, bukan permanen",NIST SP 800-207 prinsip 3,Banyak sistem harus dimatikan untuk menghentikan penyebaran,"E-01, E-12",Indikasi kepercayaan implisit antar sistem,Segmentasi dan isolasi lemah (I),"Indikasi, bukan bukti langsung"
+Komunikasi diamankan di dalam jaringan,NIST SP 800-207 prinsip 2,Tidak ada informasi,-,Tidak dapat dinilai,Tidak diketahui,Tidak ada data
+Pemantauan kondisi aset,NIST SP 800-207 prinsip 5,Tidak ada informasi SIEM atau SOC,-,Tidak dapat dinilai,Telemetri terpusat belum terbukti,Tidak ada data
+Backup dan pemulihan,ISO 22301; ISO/IEC 27001 A.8,Pemulihan lama; pemasangan ulang sistem dan aplikasi,E-11,Pemulihan bergantung pada penggantian,Backup immutable dan uji pemulihan perlu dipastikan,"Pernyataan manajemen, bukan audit"
+Integritas beban kerja,ISO/IEC 27001 A.8.9 dan A.8.28,Kode berbahaya tersisip ke aplikasi,E-11,Kontrol integritas aplikasi tidak memadai (D),Pemantauan integritas dan penandatanganan kode,Tautan sumber perlu dilengkapi
+Manajemen risiko TI,PP 71/2019 Pasal 12; POJK 4/2021,Reviu menyeluruh pasca-insiden,E-08,Respons perbaikan ada,Bukti manajemen risiko berkelanjutan belum ada,Tidak ada dokumen publik
+Rekam jejak audit,PP 71/2019 Pasal 22,Tidak ada log publik,-,Tidak dapat dinilai,Ketersediaan dan retensi log tidak diketahui,Log bukan dokumen publik
+Rencana tanggap insiden dan simulasi,Perpres 82/2022 Pasal 15,Penanganan berjalan dengan konsultan,E-08,Kapasitas respons ada,Bukti rencana dan simulasi belum ada,Tidak ada dokumen publik
+Pelaporan insiden 1x24 jam,Perpres 82/2022 Pasal 13,Pelaporan ke bursa dan OJK pada hari ke-3,E-01,Jalur pelaporan berbeda dari tenggat CSIRT,Perlu kejelasan jalur dan tenggat,Jalur CSIRT tidak publik
